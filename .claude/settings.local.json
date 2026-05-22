@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\ProjectCode\\\\requirementsDocGen\" -Recurse | Where-Object {!$_.PSIsContainer} | Select-Object FullName)"
+    ]
+  }
+}
